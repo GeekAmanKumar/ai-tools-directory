@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Midjourney",
+    "description": "Generate stunning AI art from text prompts. Perfect for designers and creators.",
+    "category": "Image Generation",
+    "pricing": "Paid",
+    "logo_url": "https://source.unsplash.com/random/100x100/?ai,art",
+    "website_url": "https://midjourney.com"
+  },
+  {
+    "id": 2,
+    "name": "ChatGPT",
+    "description": "Conversational AI for writing, coding, brainstorming, and more.",
+    "category": "Chatbot",
+    "pricing": "Freemium",
+    "logo_url": "https://source.unsplash.com/random/100x100/?chatgpt",
+    "website_url": "https://chat.openai.com"
+  },
+  {
+    "id": 3,
+    "name": "Perplexity",
+    "description": "AI search engine that answers with sources and citations.",
+    "category": "Search",
+    "pricing": "Freemium",
+    "logo_url": "https://source.unsplash.com/random/100x100/?search,ai",
+    "website_url": "https://perplexity.ai"
+  },
+  {
+    "id": 4,
+    "name": "Runway ML",
+    "description": "Video editing and generation with AI. Text-to-video, image-to-video.",
+    "category": "Video",
+    "pricing": "Paid",
+    "logo_url": "https://source.unsplash.com/random/100x100/?video,ai",
+    "website_url": "https://runwayml.com"
+  },
+  {
+    "id": 5,
+    "name": "Notion AI",
+    "description": "AI assistant inside Notion for writing, summarizing, and brainstorming.",
+    "category": "Productivity",
+    "pricing": "Paid",
+    "logo_url": "https://source.unsplash.com/random/100x100/?notion",
+    "website_url": "https://notion.so"
+  },
+  {
+    "id": 6,
+    "name": "Jasper",
+    "description": "AI writing assistant for marketing copy, blogs, and ads.",
+    "category": "Writing",
+    "pricing": "Paid",
+    "logo_url": "https://source.unsplash.com/random/100x100/?writing",
+    "website_url": "https://jasper.ai"
+  },
+  {
+    "id": 7,
+    "name": "Synthesia",
+    "description": "Create AI avatar videos from text. No camera needed.",
+    "category": "Video",
+    "pricing": "Paid",
+    "logo_url": "https://source.unsplash.com/random/100x100/?avatar",
+    "website_url": "https://synthesia.io"
+  },
+  {
+    "id": 8,
+    "name": "Gamma",
+    "description": "AI-powered presentation builder. Create decks in seconds.",
+    "category": "Productivity",
+    "pricing": "Freemium",
+    "logo_url": "https://source.unsplash.com/random/100x100/?presentation",
+    "website_url": "https://gamma.app"
+  },
+  {
+    "id": 9,
+    "name": "ElevenLabs",
+    "description": "Ultra-realistic AI voice generation and cloning.",
+    "category": "Audio",
+    "pricing": "Freemium",
+    "logo_url": "https://source.unsplash.com/random/100x100/?voice",
+    "website_url": "https://elevenlabs.io"
+  },
+  {
+    "id": 10,
+    "name": "Claude",
+    "description": "AI assistant by Anthropic. Safer, more helpful responses.",
+    "category": "Chatbot",
+    "pricing": "Freemium",
+    "logo_url": "https://source.unsplash.com/random/100x100/?claude",
+    "website_url": "https://claude.ai"
+  }
+]
